@@ -3,16 +3,21 @@ import type { Metadata } from 'next'
 import type { ReactNode } from 'react'
 import { Container } from '@/presentation/components/layout/container'
 import { Accordion } from '@/presentation/components/ui/accordion'
+import { Badge } from '@/presentation/components/ui/badge'
 import { Button } from '@/presentation/components/ui/button'
 import { Card } from '@/presentation/components/ui/card'
 import { CommandChip } from '@/presentation/components/ui/command-chip'
 import { CommandTable } from '@/presentation/components/ui/command-table'
 import { Divider } from '@/presentation/components/ui/divider'
 import { DownloadButton } from '@/presentation/components/ui/download-button'
+import { DownloadCta } from '@/presentation/components/ui/download-cta'
+import { DownloadMenu } from '@/presentation/components/ui/download-menu'
+import { LinkBar } from '@/presentation/components/ui/link-bar'
 import { MoreLink } from '@/presentation/components/ui/more-link'
 import { NavLink } from '@/presentation/components/ui/nav-link'
 import { Option, OptionList } from '@/presentation/components/ui/option'
 import { OptionCard } from '@/presentation/components/ui/option-card'
+import { PlatformCard } from '@/presentation/components/ui/platform-card'
 import { SectionTitle } from '@/presentation/components/ui/section-title'
 import { ThemeCard } from '@/presentation/components/ui/theme-card'
 
@@ -134,6 +139,26 @@ export default function DesignSystemPage() {
             Repositório público
           </DownloadButton>
         </div>
+      </Section>
+
+      <Section title="PlatformCard / Badge / DownloadCta">
+        <PlatformCard
+          title="Windows"
+          icon="/assets/icons/windows-large.svg"
+          badge="seu so"
+          featured
+        >
+          <DownloadCta label="download para Windows" href="#" />
+          <DownloadCta label="download para Windows" />
+          <DownloadMenu placeholder="Selecione outra opção" options={[]} />
+        </PlatformCard>
+        <Badge className="self-start">selo</Badge>
+        <DownloadButton>Indisponível</DownloadButton>
+      </Section>
+
+      <Section title="LinkBar">
+        <LinkBar label="Baixar versão anterior" href="#" />
+        <LinkBar label="Baixar versão anterior" />
       </Section>
 
       <Section title="OptionCard">

@@ -32,7 +32,15 @@ export function DownloadSection({ title, action, items }: DownloadSectionProps) 
                 href={item.href}
                 title={item.title}
                 description={item.description}
-                icon={<Image src={item.icon} alt="" width={24} height={24} className="size-6" />}
+                icon={
+                  <Image
+                    src={item.icon}
+                    alt=""
+                    width={24}
+                    height={24}
+                    className="size-6 object-contain"
+                  />
+                }
               />
             </li>
           ))}

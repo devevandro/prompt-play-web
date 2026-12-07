@@ -28,19 +28,32 @@ const icons = {
 } as const
 
 export interface DownloadButtonProps
-  extends AnchorHTMLAttributes<HTMLAnchorElement>, VariantProps<typeof downloadButtonVariants> {
-  href: string
-}
+  extends AnchorHTMLAttributes<HTMLAnchorElement>, VariantProps<typeof downloadButtonVariants> {}
 
 export function DownloadButton({
   tone = 'default',
   className,
   children,
+  href,
   ...props
 }: DownloadButtonProps) {
   const set = icons[tone ?? 'default']
+
+  // Sem `href` o download ainda não está disponível.
+  if (!href) {
+    return (
+      <span
+        aria-disabled="true"
+        className={cn(downloadButtonVariants({ tone }), 'hover:shadow-none', className)}
+      >
+        {children}
+        <span className="text-caption font-normal uppercase">em breve</span>
+      </span>
+    )
+  }
+
   return (
-    <a className={cn(downloadButtonVariants({ tone }), className)} {...props}>
+    <a href={href} className={cn(downloadButtonVariants({ tone }), className)} {...props}>
       {children}
       <Image src={set.idle} alt="" width={16} height={16} className="group-hover:hidden" />
       <Image src={set.hover} alt="" width={16} height={16} className="hidden group-hover:block" />
