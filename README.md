@@ -55,8 +55,13 @@ Assets do Figma ficam em `public/assets/` (`icons/`, `brand/`, `hero/`, `themes/
 - [ ] ~~Code Connect~~ (indisponível no plano Starter do Figma)
 - [x] Regras de enforcement do design system (ESLint)
 - [x] Página `/comandos` (primeiro acesso e acordeões de Playback, Sources e Library)
-- [ ] Páginas: home (hero, temas e download feitos; falta a seção de comandos)
+- [x] Páginas: home (hero, temas, comandos e download)
 - [x] Rota `/temas` (sem o bloco de forks no GitHub, à espera de dados reais)
 - [x] Favicon, ícone de toque e imagem de compartilhamento; exemplos do boilerplate removidos
+- [x] Seção de comandos na home (ícones provisórios do `lucide`)
 - [x] Menu para celular e tablet (abaixo de `lg`)
 - [x] Rota `/download` (links dos instaladores, repositório e termos pendentes)
+
+## Deploy
+
+Publicado no Coolify; cada merge na `main` dispara um deploy. Defina `NEXT_PUBLIC_SITE_URL` com o endereço público, disponível no build: sem ela, a imagem de compartilhamento aponta para `localhost`.

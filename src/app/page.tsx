@@ -1,3 +1,4 @@
+import { CommandsSection } from '@/presentation/features/home/commands-section'
 import { DownloadSection } from '@/presentation/features/home/download-section'
 import { Hero } from '@/presentation/features/home/hero'
 import { ThemesSection } from '@/presentation/features/home/themes-section'
@@ -9,6 +10,7 @@ export default function HomePage() {
     <>
       <Hero {...siteConfig.hero} />
       <ThemesSection {...siteConfig.themes} />
+      <CommandsSection {...siteConfig.homeCommands} />
       <DownloadSection {...siteConfig.download} />
     </>
   )
