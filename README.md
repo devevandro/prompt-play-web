@@ -58,4 +58,5 @@ Assets do Figma ficam em `public/assets/` (`icons/`, `brand/`, `hero/`, `themes/
 - [ ] Páginas: home (hero, temas e download feitos; falta a seção de comandos)
 - [x] Rota `/temas` (sem o bloco de forks no GitHub, à espera de dados reais)
 - [x] Favicon, ícone de toque e imagem de compartilhamento; exemplos do boilerplate removidos
+- [x] Menu para celular e tablet (abaixo de `lg`)
 - [x] Rota `/download` (links dos instaladores, repositório e termos pendentes)
