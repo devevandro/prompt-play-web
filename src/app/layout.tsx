@@ -3,6 +3,7 @@ import { Montserrat_Alternates, Space_Mono } from 'next/font/google'
 import './globals.css'
 import { Footer } from '@/presentation/components/layout/footer'
 import { Header } from '@/presentation/components/layout/header'
+import { env } from '@/shared/config/env'
 import { siteConfig } from '@/shared/config/site'
 
 const montserratAlternates = Montserrat_Alternates({
@@ -20,6 +21,7 @@ const spaceMono = Space_Mono({
 })
 
 export const metadata: Metadata = {
+  metadataBase: new URL(env.NEXT_PUBLIC_SITE_URL),
   title: siteConfig.name,
   description: siteConfig.description,
 }

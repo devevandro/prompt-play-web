@@ -48,6 +48,60 @@ export const siteConfig = {
       },
     ],
   },
+  homeCommands: {
+    title: 'comandos',
+    action: { label: 'ver mais opções', href: '/comandos' },
+    items: [
+      {
+        slug: 'radio',
+        title: 'Rádio',
+        description: 'Acessar o modo rádio;',
+        icon: 'radio' as const,
+      },
+      {
+        slug: 'radio-search',
+        title: 'Rádio search',
+        description: 'Pesquise por: estado, cidade, região e nome;',
+        icon: 'search' as const,
+      },
+      {
+        slug: 'add-radio',
+        title: 'Add rádio',
+        description: 'Para add, digite: radio add + o número da rádio;',
+        icon: 'add' as const,
+      },
+      {
+        slug: 'radio-pin',
+        title: 'Rádio pin',
+        description: 'Fixar a rádio na listagem principal;',
+        icon: 'pin' as const,
+      },
+      {
+        slug: 'volume',
+        title: 'Volume',
+        description: 'Manipular o volume, basta digitar Vol + N°;',
+        icon: 'volume' as const,
+      },
+      {
+        slug: 'fechar-abas',
+        title: 'Fechar abas',
+        description: 'Sair das abas de listagem;',
+        icon: 'closeTabs' as const,
+      },
+      {
+        slug: 'exit',
+        title: 'Exit',
+        description: 'Retornar para a home;',
+        icon: 'exit' as const,
+      },
+      {
+        slug: 'quit',
+        title: 'Quit',
+        description: 'Fechar o programa;',
+        icon: 'quit' as const,
+      },
+    ],
+  },
   themesPage: {
     title: 'temas',
     description: 'Personalize suas emoções, viva essa experiência',
