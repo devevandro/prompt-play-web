@@ -228,8 +228,8 @@ export const siteConfig = {
     badge: 'seu so',
     moreOptionsLabel: 'Outras opções de downloads',
     menuPlaceholder: 'Selecione outra opção',
-    legal:
-      'Ao baixar o Prompt Play, você concorda com os termos de licença e com as privacidades do sistema.',
+    securityNotice:
+      'O Prompt Play é open source e ainda não tem assinatura de código: o Windows SmartScreen e o Gatekeeper do macOS podem exibir alertas de segurança na instalação.',
     previousVersion: { label: 'Baixar versão anterior', href: releasesUrl },
     platforms: [
       {
