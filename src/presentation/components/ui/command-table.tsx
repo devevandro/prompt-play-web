@@ -1,9 +1,13 @@
 import { CommandChip } from '@/presentation/components/ui/command-chip'
+import { RichText } from '@/presentation/components/ui/rich-text'
 import { cn } from '@/shared/lib/cn'
 
 export interface CommandRow {
   /** Um ou mais comandos equivalentes (exibidos separados por "ou"). */
   commands: string[]
+  /** Parâmetro exibido ao lado do comando, ex.: `[number]`. */
+  argument?: string
+  /** Aceita os destaques de `RichText`. */
   description: string
 }
 
@@ -38,7 +42,10 @@ export function CommandTable({ headers, rows, className }: CommandTableProps) {
           {rows.map((row, index) => {
             const dark = index % 2 === 1
             return (
-              <tr key={row.commands.join('|')} className={dark ? 'bg-surface-alt' : 'bg-canvas'}>
+              <tr
+                key={[...row.commands, row.argument].join('|')}
+                className={dark ? 'bg-surface-alt' : 'bg-canvas'}
+              >
                 <td className="h-16 border-t border-table-border px-4">
                   <div className="flex items-end gap-2">
                     {row.commands.map((command, i) => (
@@ -46,13 +53,20 @@ export function CommandTable({ headers, rows, className }: CommandTableProps) {
                         {i > 0 && (
                           <span className="font-mono text-body-lg text-foreground">ou</span>
                         )}
-                        <CommandChip tone={dark ? 'dark' : 'light'}>{command}</CommandChip>
+                        <CommandChip className="flex-1" tone={dark ? 'dark' : 'light'}>
+                          {command}
+                        </CommandChip>
                       </span>
                     ))}
+                    {row.argument && (
+                      <span className="font-mono text-body-lg text-foreground uppercase">
+                        {row.argument}
+                      </span>
+                    )}
                   </div>
                 </td>
                 <td className="h-16 border-t border-l border-table-border px-4 font-mono text-label text-foreground">
-                  {row.description}
+                  <RichText text={row.description} />
                 </td>
               </tr>
             )

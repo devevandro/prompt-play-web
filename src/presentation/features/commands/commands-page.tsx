@@ -1,7 +1,9 @@
 import { Container } from '@/presentation/components/layout/container'
 import { Accordion } from '@/presentation/components/ui/accordion'
+import { CodeBlock } from '@/presentation/components/ui/code-block'
 import { CommandTable, type CommandRow } from '@/presentation/components/ui/command-table'
 import { Divider } from '@/presentation/components/ui/divider'
+import { RichText } from '@/presentation/components/ui/rich-text'
 import { SectionTitle } from '@/presentation/components/ui/section-title'
 
 export interface CommandGroup {
@@ -9,6 +11,8 @@ export interface CommandGroup {
   title: string
   summary: string
   rows?: CommandRow[]
+  /** Explicações abaixo da tabela: parágrafos (com `RichText`) ou blocos de código. */
+  notes?: (string | { code: string })[]
 }
 
 export interface CommandsPageProps {
@@ -36,6 +40,19 @@ export function CommandsPage({ title, description, firstAccess, groups }: Comman
             <SectionTitle id={group.slug} as="h2" variant="subtitle" title={group.title} />
             <Accordion summary={group.summary}>
               {group.rows && <CommandTable headers={firstAccess.headers} rows={group.rows} />}
+              {group.notes && (
+                <div className="flex flex-col gap-6 px-4 pt-10 text-label text-foreground">
+                  {group.notes.map((note) =>
+                    typeof note === 'string' ? (
+                      <p key={note}>
+                        <RichText text={note} />
+                      </p>
+                    ) : (
+                      <CodeBlock key={note.code} code={note.code} />
+                    ),
+                  )}
+                </div>
+              )}
             </Accordion>
             {index < groups.length - 1 && <Divider />}
           </section>

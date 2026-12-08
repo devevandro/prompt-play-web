@@ -1,3 +1,5 @@
+import { libraryNotes, libraryRows, playbackRows, sourceNotes, sourceRows } from './commands'
+
 export const siteConfig = {
   name: 'PromptPlay',
   description: 'PromptPlay, seu terminal de áudios.',
@@ -265,16 +267,21 @@ export const siteConfig = {
         slug: 'playback',
         title: 'Playback',
         summary: 'Playback são comandos pra você navegar no PromptPlay',
+        rows: playbackRows,
       },
       {
         slug: 'sources',
         title: 'Sources',
         summary: 'Os comandos específicos da fonte só funcionam no modo ativo',
+        rows: sourceRows,
+        notes: sourceNotes,
       },
       {
         slug: 'library',
         title: 'Library',
         summary: 'Comandos para ver quais são suas rádios na sua biblioteca',
+        rows: libraryRows,
+        notes: libraryNotes,
       },
     ],
   },

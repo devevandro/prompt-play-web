@@ -11,7 +11,7 @@ export function CommandChip({ tone = 'light', className, ...props }: CommandChip
   return (
     <kbd
       className={cn(
-        'inline-flex items-center justify-center rounded-md px-8 py-2 font-display text-body-lg font-medium text-foreground capitalize',
+        'inline-flex items-center justify-center rounded-md px-2 py-2 font-display text-body-lg font-medium whitespace-nowrap text-foreground',
         tone === 'light' ? 'bg-chip' : 'bg-chip-dark',
         className,
       )}
