@@ -4,33 +4,17 @@ import { Container } from './container'
 import type { HeaderLink } from './header'
 
 export interface FooterProps {
-  contact: { phone: string; email: string; address: string[] }
   links: HeaderLink[]
   legal: string
 }
 
-/** Figma: menu/footer > footer. Três colunas no desktop, empilhadas abaixo de `lg`. */
-export function Footer({ contact, links, legal }: FooterProps) {
+/** Figma: menu/footer > footer. Marca e links lado a lado no desktop, empilhados abaixo de `lg`. */
+export function Footer({ links, legal }: FooterProps) {
   return (
     <footer className="relative overflow-hidden bg-background pt-20 pb-8">
-      <Container className="grid gap-10 lg:grid-cols-4">
+      <Container className="flex flex-col gap-10 lg:flex-row lg:justify-between">
         <div>
           <Image src="/assets/brand/logo-wordmark.svg" alt="PromptPlay" width={152} height={30} />
-        </div>
-
-        <div className="flex flex-col gap-4 lg:col-span-2">
-          <h2 className="font-display text-lead font-medium text-foreground uppercase">Contato</h2>
-          <div className="max-w-100 text-label leading-8 text-foreground-muted uppercase">
-            <p>{contact.phone}</p>
-            <p>{contact.email}</p>
-          </div>
-          <hr className="max-w-100 border-divider" />
-          <address className="max-w-100 text-label leading-8 text-foreground-muted not-italic">
-            {contact.address.map((line) => (
-              <p key={line}>{line}</p>
-            ))}
-          </address>
-          <hr className="max-w-100 border-divider" />
         </div>
 
         <div className="flex flex-col gap-4">
