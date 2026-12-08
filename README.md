@@ -45,7 +45,7 @@ Páginas só usam tokens e componentes do design system. O ESLint (`eslint.desig
 
 Em `src/presentation/components/`: `ui/` (`Button`, `DownloadButton`, `OptionCard`, `NavLink`, `SectionTitle`, `MoreLink`, `ThemeCard`, `Option`, `Card`, `Badge`, `PlatformCard`, `DownloadCta`, `DownloadMenu`, `LinkBar`, `FeatureRow`, `ThemePreview`, `Accordion`, `CommandTable`, `CommandChip`, `RichText`, `CodeBlock`, `Divider`) e `layout/` (`Container`, `Header`, `Footer`, `Brand`). Todos usam só tokens e têm testes ao lado.
 
-Assets do Figma ficam em `public/assets/` (`icons/`, `brand/`, `hero/`, `themes/`, `decorations/` e `backgrounds/`). Para revisar visualmente tokens e componentes, rode `pnpm dev` e abra `/design-system`.
+Assets do Figma ficam em `public/assets/` (`icons/`, `brand/`, `hero/`, `themes/`, `decorations/` e `backgrounds/`). Para revisar visualmente tokens e componentes, rode `pnpm dev` e abra `/design-system` (a rota responde 404 em produção).
 
 ## Status
 
@@ -57,4 +57,5 @@ Assets do Figma ficam em `public/assets/` (`icons/`, `brand/`, `hero/`, `themes/
 - [x] Página `/comandos` (primeiro acesso e acordeões de Playback, Sources e Library)
 - [ ] Páginas: home (hero, temas e download feitos; falta a seção de comandos)
 - [x] Rota `/temas` (sem o bloco de forks no GitHub, à espera de dados reais)
+- [x] Favicon, ícone de toque e imagem de compartilhamento; exemplos do boilerplate removidos
 - [x] Rota `/download` (links dos instaladores, repositório e termos pendentes)

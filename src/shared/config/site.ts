@@ -9,11 +9,6 @@ export const siteConfig = {
     { label: 'Download', href: '/download' },
   ],
   cta: { label: 'Baixar app', href: '/download' },
-  contact: {
-    phone: '+55 43 99999-9999',
-    email: 'contato@promptplay.com',
-    address: ['Rua: Maria Staiger Vilar, 59 - Fortunato Sibim', 'Cornélio Procópio - PR'],
-  },
   hero: {
     title: [
       { text: 'Controle sua ' },
@@ -241,7 +236,7 @@ export const siteConfig = {
       },
     ],
   },
-  legal: 'E©F © Alguns direitos reservados',
+  legal: 'Alguns direitos reservados',
   commands: {
     title: 'comandos',
     description: 'Referência dos comandos aceitos pela entrada de terminal do Prompt Play.',

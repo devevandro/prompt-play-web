@@ -30,7 +30,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body>
         <Header links={siteConfig.nav} cta={siteConfig.cta} />
         <main>{children}</main>
-        <Footer contact={siteConfig.contact} links={siteConfig.nav} legal={siteConfig.legal} />
+        <Footer links={siteConfig.nav} legal={siteConfig.legal} />
       </body>
     </html>
   )

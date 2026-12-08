@@ -1,5 +1,6 @@
 import { Radio, Search } from 'lucide-react'
 import type { Metadata } from 'next'
+import { notFound } from 'next/navigation'
 import type { ReactNode } from 'react'
 import { Container } from '@/presentation/components/layout/container'
 import { Accordion } from '@/presentation/components/ui/accordion'
@@ -72,8 +73,11 @@ function Section({ title, children }: { title: string; children: ReactNode }) {
   )
 }
 
-/** Página de revisão visual do design system: tokens e componentes com variantes/estados. */
+/** Página de revisão visual do design system (só em `pnpm dev`): tokens, variantes e estados. */
 export default function DesignSystemPage() {
+  // Ferramenta de desenvolvimento: em produção a rota responde 404.
+  if (process.env.NODE_ENV === 'production') notFound()
+
   return (
     <Container className="flex flex-col gap-16 py-8">
       <SectionTitle
