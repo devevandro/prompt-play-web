@@ -10,10 +10,13 @@ export interface AccordionProps extends DetailsHTMLAttributes<HTMLDetailsElement
 export function Accordion({ summary, className, children, ...props }: AccordionProps) {
   return (
     <details
-      className={cn('group rounded-md border-2 border-neutral-40 bg-neutral-8', className)}
+      className={cn(
+        'group rounded-md border-2 border-neutral-40 bg-neutral-8 open:border-transparent open:bg-transparent',
+        className,
+      )}
       {...props}
     >
-      <summary className="flex cursor-pointer list-none items-center justify-between gap-4 rounded-md px-4 py-2 font-mono text-lead text-foreground-soft [&::-webkit-details-marker]:hidden">
+      <summary className="flex cursor-pointer list-none items-center justify-between gap-4 rounded-md px-4 py-2 font-mono text-lead text-foreground-soft group-open:px-0 group-open:text-foreground-subtle [&::-webkit-details-marker]:hidden">
         <span>{summary}</span>
         <Image
           src="/assets/icons/chevron-forward-soft.svg"
@@ -23,7 +26,7 @@ export function Accordion({ summary, className, children, ...props }: AccordionP
           className="shrink-0 rotate-90 transition-transform group-open:-rotate-90"
         />
       </summary>
-      <div className="px-4 pt-2 pb-4">{children}</div>
+      <div className="pt-6">{children}</div>
     </details>
   )
 }

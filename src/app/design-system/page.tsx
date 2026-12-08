@@ -6,6 +6,7 @@ import { Accordion } from '@/presentation/components/ui/accordion'
 import { Badge } from '@/presentation/components/ui/badge'
 import { Button } from '@/presentation/components/ui/button'
 import { Card } from '@/presentation/components/ui/card'
+import { CodeBlock } from '@/presentation/components/ui/code-block'
 import { CommandChip } from '@/presentation/components/ui/command-chip'
 import { CommandTable } from '@/presentation/components/ui/command-table'
 import { Divider } from '@/presentation/components/ui/divider'
@@ -19,6 +20,7 @@ import { NavLink } from '@/presentation/components/ui/nav-link'
 import { Option, OptionList } from '@/presentation/components/ui/option'
 import { OptionCard } from '@/presentation/components/ui/option-card'
 import { PlatformCard } from '@/presentation/components/ui/platform-card'
+import { RichText } from '@/presentation/components/ui/rich-text'
 import { SectionTitle } from '@/presentation/components/ui/section-title'
 import { ThemeCard } from '@/presentation/components/ui/theme-card'
 import { ThemePreview } from '@/presentation/components/ui/theme-preview'
@@ -251,6 +253,13 @@ export default function DesignSystemPage() {
             { commands: ['radio', 'fm'], description: 'Abre o player em transmissões de rádio.' },
           ]}
         />
+      </Section>
+
+      <Section title="RichText / CodeBlock">
+        <p>
+          <RichText text="Use [[radio add [number]]] para salvar. {{(PIN: NUMBER)}}" />
+        </p>
+        <CodeBlock code="radio add Name | City | State | URL | Frequency" />
       </Section>
 
       <Section title="Accordion / Divider">
