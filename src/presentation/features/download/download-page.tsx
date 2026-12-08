@@ -34,7 +34,8 @@ export interface DownloadPageProps {
   badge: string
   moreOptionsLabel: string
   menuPlaceholder: string
-  legal: string
+  /** Aviso sobre alertas do sistema na instalação, logo abaixo do download em destaque. */
+  securityNotice: string
   previousVersion: { label: string; href?: string }
   platforms: DownloadPlatform[]
 }
@@ -50,7 +51,7 @@ export function DownloadPage({
   badge,
   moreOptionsLabel,
   menuPlaceholder,
-  legal,
+  securityNotice,
   previousVersion,
   platforms,
 }: DownloadPageProps) {
@@ -97,6 +98,9 @@ export function DownloadPage({
               </div>
               {moreOptions(featured)}
             </PlatformCard>
+            <p className="max-w-190 text-center text-small text-foreground-muted">
+              {securityNotice}
+            </p>
             <Divider className="w-full" />
           </div>
         )}
@@ -121,7 +125,6 @@ export function DownloadPage({
               </li>
             ))}
           </ul>
-          <p className="text-center text-small text-foreground-muted">{legal}</p>
           <Divider />
           <LinkBar label={previousVersion.label} href={previousVersion.href} />
         </div>

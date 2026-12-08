@@ -25,6 +25,10 @@ src/
 - Prefira Server Components; use `'use client'` apenas onde houver estado/efeitos/eventos.
 - Imports usam o alias `@/` (= `src/`). Estilo: Tailwind utility classes; use `cn()` de `@/shared/lib/cn`.
 
+## Licença
+
+MIT (`LICENSE`).
+
 ## Comandos
 
 - `pnpm dev` · `pnpm build` · `pnpm lint` · `pnpm typecheck` · `pnpm test` · `pnpm format`

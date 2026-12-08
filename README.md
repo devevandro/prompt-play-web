@@ -64,8 +64,12 @@ Assets do Figma ficam em `public/assets/` (`icons/`, `brand/`, `hero/`, `themes/
 
 ## Downloads
 
-Os botões de `/download` apontam para as releases de [`devevandro/prompt-play`](https://github.com/devevandro/prompt-play/releases). Ao publicar uma versão nova, atualize `appVersion` em `src/shared/config/releases.ts`.
+Os botões de `/download` apontam para as releases de [`devevandro/prompt-play`](https://github.com/devevandro/prompt-play/releases). Ao publicar uma versão nova, atualize `appVersion` em `src/shared/config/releases.ts`. A página avisa que o app ainda não tem assinatura de código (`downloadPage.securityNotice`); remova o aviso quando ele for assinado.
 
 ## Deploy
 
 Publicado no Coolify; cada merge na `main` dispara um deploy. Defina `NEXT_PUBLIC_SITE_URL` com o endereço público, disponível no build: sem ela, a imagem de compartilhamento aponta para `localhost`.
+
+## Licença
+
+[MIT](./LICENSE)
