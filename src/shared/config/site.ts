@@ -1,4 +1,5 @@
 import { libraryNotes, libraryRows, playbackRows, sourceNotes, sourceRows } from './commands'
+import { releaseAsset, releasesUrl, repositoryUrl } from './releases'
 
 export const siteConfig = {
   name: 'PromptPlay',
@@ -200,14 +201,14 @@ export const siteConfig = {
       {
         slug: 'macos',
         title: 'macOS',
-        description: 'Universal (Apple Silicon/ Intel)',
+        description: '.Dmg, .Zip',
         icon: '/assets/icons/apple.svg',
         href: '/download#macos',
       },
       {
         slug: 'linux',
         title: 'Linux',
-        description: '.Deb, .Rpm, .Tar.Gz',
+        description: '.AppImage, .Deb, .Rpm',
         icon: '/assets/icons/linux.svg',
         href: '/download#linux',
       },
@@ -229,8 +230,7 @@ export const siteConfig = {
     menuPlaceholder: 'Selecione outra opção',
     legal:
       'Ao baixar o Prompt Play, você concorda com os termos de licença e com as privacidades do sistema.',
-    previousVersion: { label: 'Baixar versão anterior', href: undefined as string | undefined },
-    // Preencha `href` e `options` quando os instaladores forem publicados.
+    previousVersion: { label: 'Baixar versão anterior', href: releasesUrl },
     platforms: [
       {
         slug: 'windows',
@@ -243,8 +243,11 @@ export const siteConfig = {
         featuredLabel: 'download para Windows',
         requirement: 'Requer Windows 10 ou superior',
         featuredRequirement: 'Requer Windows 10, 11 (x64/RAM)',
-        href: undefined as string | undefined,
-        options: [] as { label: string; href: string }[],
+        href: releaseAsset('win', 'exe'),
+        options: [
+          { label: 'Portátil (.exe)', href: releaseAsset('win', 'exe') },
+          { label: 'Compactado (.zip)', href: releaseAsset('win', 'zip') },
+        ],
       },
       {
         slug: 'macos',
@@ -253,12 +256,15 @@ export const siteConfig = {
         icon: '/assets/icons/apple.svg',
         largeIcon: '/assets/icons/apple-large.svg',
         tone: 'default' as const,
-        buttonLabel: 'Mac Universal',
+        buttonLabel: 'Mac (.dmg)',
         featuredLabel: 'download para macOS',
         requirement: 'Requer macOS 12.0 ou superior',
         featuredRequirement: 'Requer macOS 12.0 ou superior',
-        href: undefined as string | undefined,
-        options: [] as { label: string; href: string }[],
+        href: releaseAsset('mac', 'dmg'),
+        options: [
+          { label: 'Imagem de disco (.dmg)', href: releaseAsset('mac', 'dmg') },
+          { label: 'Compactado (.zip)', href: releaseAsset('mac', 'zip') },
+        ],
       },
       {
         slug: 'linux',
@@ -271,8 +277,13 @@ export const siteConfig = {
         featuredLabel: 'download para Linux',
         requirement: 'Requerimentos para Linux',
         featuredRequirement: 'Requerimentos para Linux',
-        href: undefined as string | undefined,
-        options: [] as { label: string; href: string }[],
+        href: releaseAsset('linux', 'deb'),
+        options: [
+          { label: 'Debian/Ubuntu (.deb)', href: releaseAsset('linux', 'deb') },
+          { label: 'Fedora/RHEL (.rpm)', href: releaseAsset('linux', 'rpm') },
+          { label: 'AppImage', href: releaseAsset('linux', 'AppImage') },
+          { label: 'FreeBSD (.freebsd)', href: releaseAsset('linux', 'freebsd') },
+        ],
       },
       {
         slug: 'source',
@@ -285,8 +296,11 @@ export const siteConfig = {
         featuredLabel: 'ver código-fonte',
         requirement: 'Ver repositório no GitHub',
         featuredRequirement: 'Ver repositório no GitHub',
-        href: undefined as string | undefined,
-        options: [] as { label: string; href: string }[],
+        href: repositoryUrl,
+        options: [
+          { label: 'Repositório no GitHub', href: repositoryUrl },
+          { label: 'Todas as versões', href: releasesUrl },
+        ],
       },
     ],
   },
