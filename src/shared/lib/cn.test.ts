@@ -46,4 +46,9 @@ describe('cn', () => {
   it('cor de texto posterior ainda substitui a anterior', () => {
     expect(cn('text-foreground', 'text-primary')).toBe('text-primary')
   })
+
+  it('mantém o tamanho "featured" junto da cor e o degradê "spotlight" junto do fundo', () => {
+    expect(cn('text-featured', 'text-cyan')).toBe('text-featured text-cyan')
+    expect(cn('bg-background', 'bg-spotlight')).toBe('bg-background bg-spotlight')
+  })
 })

@@ -56,6 +56,9 @@
   --pp-gradient-hero:
     radial-gradient(ellipse 370px 170px at 0 0, rgb(31 152 153 / 0.42), transparent),
     linear-gradient(100deg, var(--pp-teal-900) 28%, var(--pp-teal-950) 90%);
+
+  /* Luz ciano difusa atrás do destaque da página de temas */
+  --pp-gradient-spotlight: radial-gradient(closest-side, rgb(9 206 206 / 0.24), transparent);
 }
 
 @theme {
@@ -108,6 +111,7 @@
   /* ---------- Degradê ---------- */
   --background-image-gradient-primary: var(--pp-gradient-primary);
   --background-image-hero: var(--pp-gradient-hero);
+  --background-image-spotlight: var(--pp-gradient-spotlight);
 
   /* ---------- Tipografia ---------- */
   --font-display: var(--font-montserrat-alternates), ui-sans-serif, system-ui, sans-serif;
@@ -115,6 +119,9 @@
 
   --text-hero: 3.5rem; /* 56, sem tracking (medido nos prints do Figma) */
   --text-hero--line-height: 4.5rem; /* 72 */
+
+  --text-featured: 3rem; /* 48: nome do tema em destaque */
+  --text-featured--line-height: 3.5rem; /* 56 */
 
   --text-heading: 1.9213rem; /* 30.74: título de card */
   --text-heading--line-height: 2.5619rem; /* 40.99 */
