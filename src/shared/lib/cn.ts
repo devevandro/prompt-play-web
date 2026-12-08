@@ -13,6 +13,7 @@ const twMerge = extendTailwindMerge({
         {
           text: [
             'hero',
+            'featured',
             'heading',
             'body-lg',
             'link',
@@ -28,7 +29,7 @@ const twMerge = extendTailwindMerge({
       ],
       'max-w': [{ 'max-w': ['content', 'page'] }],
       shadow: [{ shadow: ['glow-xs', 'glow-sm', 'glow-md', 'glow-soft'] }],
-      'bg-image': [{ bg: ['gradient-primary', 'hero'] }],
+      'bg-image': [{ bg: ['gradient-primary', 'hero', 'spotlight'] }],
     },
   },
 })

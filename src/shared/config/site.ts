@@ -2,7 +2,7 @@ export const siteConfig = {
   name: 'PromptPlay',
   description: 'PromptPlay, seu terminal de áudios.',
   nav: [
-    { label: 'Temas', href: '/#temas' },
+    { label: 'Temas', href: '/temas' },
     { label: 'Comandos', href: '/comandos' },
     { label: 'Download', href: '/download' },
   ],
@@ -50,6 +50,90 @@ export const siteConfig = {
         imageAlt: 'Terminal do PromptPlay com o tema Claude Code',
       },
     ],
+  },
+  themesPage: {
+    title: 'temas',
+    description: 'Personalize suas emoções, viva essa experiência',
+    featured: {
+      title: 'Claude Code',
+      text: [
+        { text: 'Um tema ' },
+        { text: 'moderno', accent: true },
+        { text: ' e ' },
+        { text: 'minimalista', accent: true },
+        { text: ' baseado no estilo ' },
+        { text: 'claude', underline: true },
+        { text: ', cores suaves, alto contraste e foco total na sua ' },
+        { text: 'produtividade', accent: true },
+        { text: '.' },
+      ],
+      image: {
+        src: '/assets/themes/claude-code-large.png',
+        alt: 'Terminal do PromptPlay com o tema Claude Code',
+      },
+    },
+    features: [
+      {
+        slug: 'ouvir',
+        title: 'Fácil de ouvir',
+        description:
+          'O PromptPlay facilita sua navegação através das rádios e músicas do seu PC, viaje pelas ondas com o Claude Code, interface moderna e neutra, cores e swing de pura melodia e bem-estar.',
+        image: {
+          src: '/assets/themes/claude-code-large.png',
+          alt: 'Terminal do PromptPlay com o tema Claude Code',
+        },
+      },
+      {
+        slug: 'instalar',
+        title: 'Rápido pra instalar',
+        description:
+          'Faça o fork do repositório no Git e obtenha o PromptPlay, rápido, fácil e sem complicações para a sua instalação, siga os passos e em minutos você estará on-line.',
+        image: {
+          src: '/assets/themes/claude-code-large.png',
+          alt: 'Terminal do PromptPlay com o tema Claude Code',
+        },
+      },
+      {
+        slug: 'personalize',
+        title: 'Personalize',
+        description:
+          'O PromptPlay disponibiliza versões que compõem seu dia, tentando te colocar na vibe certa para a ocasião, seja ela de trabalho ou de relaxamento, conecte suas emoções e deixe com a sua cara.',
+        image: {
+          src: '/assets/themes/claude-code-large.png',
+          alt: 'Terminal do PromptPlay com o tema Claude Code',
+        },
+      },
+    ],
+    more: {
+      title: 'mais temas',
+      description: 'Personalize suas emoções, viva essa experiência',
+      items: [
+        {
+          slug: 'dark-soul',
+          title: 'Dark Soul',
+          image: {
+            src: '/assets/themes/dark-soul-large.png',
+            alt: 'Terminal do PromptPlay com o tema Dark Soul',
+          },
+        },
+        {
+          slug: 'tokyo-night',
+          title: 'Tokyo Night',
+          image: {
+            src: '/assets/themes/tokyo-night-large.png',
+            alt: 'Terminal do PromptPlay com o tema Tokyo Night',
+          },
+        },
+        {
+          slug: 'synthwave',
+          title: 'Synthwave',
+          image: {
+            src: '/assets/themes/synthwave-large.png',
+            alt: 'Terminal do PromptPlay com o tema Synthwave',
+          },
+        },
+      ],
+    },
   },
   download: {
     title: 'download',

@@ -9,6 +9,7 @@ import { Card } from '@/presentation/components/ui/card'
 import { CommandChip } from '@/presentation/components/ui/command-chip'
 import { CommandTable } from '@/presentation/components/ui/command-table'
 import { Divider } from '@/presentation/components/ui/divider'
+import { FeatureRow } from '@/presentation/components/ui/feature-row'
 import { DownloadButton } from '@/presentation/components/ui/download-button'
 import { DownloadCta } from '@/presentation/components/ui/download-cta'
 import { DownloadMenu } from '@/presentation/components/ui/download-menu'
@@ -20,6 +21,7 @@ import { OptionCard } from '@/presentation/components/ui/option-card'
 import { PlatformCard } from '@/presentation/components/ui/platform-card'
 import { SectionTitle } from '@/presentation/components/ui/section-title'
 import { ThemeCard } from '@/presentation/components/ui/theme-card'
+import { ThemePreview } from '@/presentation/components/ui/theme-preview'
 
 export const metadata: Metadata = { title: 'Design System · PromptPlay' }
 
@@ -191,6 +193,19 @@ export default function DesignSystemPage() {
             description="Vibe retro-futurista com cores neon e um toque dos anos 90."
           />
         </div>
+      </Section>
+
+      <Section title="FeatureRow / ThemePreview">
+        <FeatureRow
+          title="Fácil de ouvir"
+          description="Bloco de destaque com texto e captura."
+          image={{ src: '/assets/themes/claude-code-large.png', alt: 'Tema Claude Code' }}
+        />
+        <ThemePreview
+          className="max-w-90"
+          title="Dark Soul"
+          image={{ src: '/assets/themes/dark-soul-large.png', alt: 'Tema Dark Soul' }}
+        />
       </Section>
 
       <Section title="MoreLink">
